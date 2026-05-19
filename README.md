@@ -15,8 +15,11 @@ O projeto serve como uma base prática para a integração entre interfaces web 
 1.  **Feedback Visual:** Em caso de falha na autenticação (usuário inexistente ou senha incorreta), o sistema deve impedir o acesso e retornar uma mensagem de erro clara e amigável na própria tela de login.
 2.  **Exibição Dinâmica:** A landing page deve utilizar o PHP para renderizar informações de acordo com o usuário logado (ex: "Bem-vindo, [Nome do Usuário]").
 
+## Importante:
+os arquivos PHP foram testados com apache via XAMPP
+
 ## Próximos Passos
 - [ ] Modelar e criar o banco de dados e a tabela de usuários no MySQL.
 - [X] Criar a estrutura das páginas (Login e Landing Page) com HTML e CSS.
 - [ ] Configurar a conexão do PHP com o banco de dados.
-- [ ] Implementar a lógica de validação de login e criação de sessão.
+- [X] Implementar a lógica de validação de login e criação de sessão.
