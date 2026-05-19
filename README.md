@@ -19,7 +19,7 @@ O projeto serve como uma base prática para a integração entre interfaces web 
 os arquivos PHP foram testados com apache via XAMPP
 
 ## Próximos Passos
-- [ ] Modelar e criar o banco de dados e a tabela de usuários no MySQL.
+- [X] Modelar e criar o banco de dados e a tabela de usuários no MySQL.
 - [X] Criar a estrutura das páginas (Login e Landing Page) com HTML e CSS.
-- [ ] Configurar a conexão do PHP com o banco de dados.
+- [X] Configurar a conexão do PHP com o banco de dados.
 - [X] Implementar a lógica de validação de login e criação de sessão.
