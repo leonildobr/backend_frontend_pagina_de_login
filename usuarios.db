@@ -1,0 +1,20 @@
+-- 1. Cria o banco de dados chamado 'sistema_login'
+CREATE DATABASE sistema_login;
+
+-- 2. Seleciona o banco de dados que acabamos de criar para usá-lo
+USE sistema_login;
+
+-- 3. Cria a tabela 'usuarios' com três colunas: id, usuario e senha
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(50) NOT NULL UNIQUE,
+    senha VARCHAR(255) NOT NULL
+);
+
+-- 4. Insere alguns usuários de teste
+-- NOTA DIDÁTICA: Estamos salvando a senha em texto puro para facilitar o 
+-- aprendizado inicial. Em projetos reais, usaríamos criptografia aqui!
+INSERT INTO usuarios (usuario, senha) VALUES
+('admin', '1234'),
+('visitante', 'senha123'),
+('teste', '0000');
