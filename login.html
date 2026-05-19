@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Entrar no Sistema</h2>
+        
+        <!-- 
+          FUTURA INTEGRAÇÃO COM PHP:
+          No futuro, adicionaremos os atributos action="processa_login.php" e method="POST" 
+          na tag <form> abaixo. É esse formulário que enviará os dados digitados para o PHP 
+          consultar no banco de dados MySQL.
+        -->
+        <form action="landing.html"> 
+            
+            <label for="usuario">Usuário:</label>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+
+            <!-- 
+              FUTURA INTEGRAÇÃO COM PHP:
+              Aqui também poderemos adicionar um bloco de código PHP para exibir
+              mensagens de erro (ex: "Usuário ou senha incorretos") caso a consulta
+              ao MySQL falhe.
+            -->
+
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+
+</body>
+</html>

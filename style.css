@@ -1,0 +1,164 @@
+/* ==========================================================================
+   ESTILO GERAL (Compartilhado entre as duas páginas)
+   ========================================================================== */
+
+/* O reset universal '*' remove as margens e paddings padrões do navegador */
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho do elemento */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc; /* Um cinza bem claro e azulado, muito limpo */
+    color: #0f172a;            /* Azul escuro quase preto para excelente leitura */
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #3b82f6; /* Azul moderno para os links */
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #2563eb; /* Escurece um pouco o azul ao passar o mouse */
+}
+
+
+/* ==========================================================================
+   PÁGINA DE LOGIN (login.html)
+   ========================================================================== */
+
+.login-container {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0; /* Borda sutil */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    
+    /* Centralização simples na tela */
+    width: 90%;
+    max-width: 400px;
+    margin: 15vh auto; /* 15% do topo da tela e centralizado nas laterais */
+}
+
+.login-container h2 {
+    margin-bottom: 24px;
+    color: #1e293b;
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Organização dos elementos do formulário em coluna */
+.login-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #475569;
+    font-size: 14px;
+}
+
+.login-container input {
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    background-color: #f8fafc;
+    transition: all 0.2s;
+}
+
+/* Efeito visual focado (quando o usuário clica para digitar) */
+.login-container input:focus {
+    border-color: #3b82f6;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.login-container button {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 5px;
+}
+
+.login-container button:hover {
+    background-color: #2563eb;
+}
+
+
+/* ==========================================================================
+   LANDING PAGE (landing.html)
+   ========================================================================== */
+
+header {
+    background-color: #1e293b; /* Fundo escuro elegante para a barra superior */
+    color: #ffffff;
+    padding: 16px 32px;
+    
+    /* Alinha o título à esquerda e o menu à direita */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Garante que quebre linha em telas muito pequenas (celulares) */
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px; /* Espaçamento entre os itens do menu */
+}
+
+header nav a {
+    color: #94a3b8; /* Cor cinza clara para os links do menu */
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: #ffffff; /* Fica branco ao passar o mouse */
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #1e293b;
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+
+section p {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.7;
+}
