@@ -17,6 +17,6 @@ O projeto serve como uma base prática para a integração entre interfaces web 
 
 ## Próximos Passos
 - [ ] Modelar e criar o banco de dados e a tabela de usuários no MySQL.
-- [ ] Criar a estrutura das páginas (Login e Landing Page) com HTML e CSS.
+- [X] Criar a estrutura das páginas (Login e Landing Page) com HTML e CSS.
 - [ ] Configurar a conexão do PHP com o banco de dados.
 - [ ] Implementar a lógica de validação de login e criação de sessão.
